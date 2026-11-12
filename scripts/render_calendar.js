@@ -59,7 +59,8 @@ function main() {
     const it = get(k);
     if (String(it.text || '').trim()) {
       filled++;
-      if (it.work) { workDays++; lastActive = k; }
+      workDays++;          // 出勤口径与网页一致：有内容即出勤，不受 work 标记影响
+      lastActive = k;
       if (String(it.note || '').includes('★')) starred++;
     }
   });
