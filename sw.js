@@ -1,5 +1,5 @@
 /* 离线缓存：让「添加到主屏幕」后无网也能打开 */
-const CACHE = 'wb-calendar-v16';
+const CACHE = 'wb-calendar-v17';
 const ASSETS = [
   './',
   './index.html',
